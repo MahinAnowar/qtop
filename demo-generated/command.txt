@@ -1,0 +1,1 @@
+/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python -m qtop_py.cli -c ON -F -b demo

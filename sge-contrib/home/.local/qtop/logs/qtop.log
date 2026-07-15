@@ -1,0 +1,40 @@
+2026-07-15 13:27:35 - INFO - 
+==================================================STARTING NEW LOG ENTRY...==================================================
+
+
+2026-07-15 13:27:35 - DEBUG - Verbosity level = 2
+2026-07-15 13:27:35 - DEBUG - input, output isatty: False	False
+2026-07-15 13:27:35 - DEBUG - args.COLOR is now set to: ON
+2026-07-15 13:27:35 - DEBUG - Initial qtop directory: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop
+2026-07-15 13:27:35 - DEBUG - File state before parse: <_io.TextIOWrapper name='/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtopconf.yaml' mode='r' encoding='UTF-8'>
+2026-07-15 13:27:35 - DEBUG - File state after parse: <_io.TextIOWrapper name='/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtopconf.yaml' mode='r' encoding='UTF-8'>
+2026-07-15 13:27:35 - INFO - Default configuration dictionary loaded. Length: 34 items
+2026-07-15 13:27:35 - INFO - qtopconf.yaml could not be found in /etc/
+2026-07-15 13:27:35 - INFO - User qtopconf.yaml could not be found in /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/artifacts/backend-colour/sge-contrib/home/.local/qtop/
+2026-07-15 13:27:35 - INFO - Updated main dictionary. Length: 34 items
+2026-07-15 13:27:35 - DEBUG - auto files will be saved in directory /private/tmp/qtop_results_mahinanowar.
+2026-07-15 13:27:35 - DEBUG - temp_filepath: /private/tmp/qtop_results_mahinanowar/qtop_fullview_20260715T132735_faprqc0g.out
+2026-07-15 13:27:35 - DEBUG - User-defined source directory: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib
+2026-07-15 13:27:35 - DEBUG - Working directory is now: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib
+2026-07-15 13:27:35 - WARNING - Failed to autodetect terminal size. (Running in an IDE?in a pipe?) Trying values in qtopconf.yaml.
+2026-07-15 13:27:35 - DEBUG - (hardcoded) fallback terminal size v, h:53, 176
+2026-07-15 13:27:35 - INFO - User-selected scheduler: sge
+2026-07-15 13:27:35 - DEBUG - job_ids, usernames, job_states, queue_names lengths: 93, 93, 93, 93
+2026-07-15 13:27:35 - DEBUG - Parsing tree of /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib/qstat.F.xml.stdout
+2026-07-15 13:27:35 - INFO - Total running jobs found: 61
+2026-07-15 13:27:35 - INFO - Total queued jobs found: 31
+2026-07-15 13:27:35 - DEBUG - qstatq_list contains 21 elements
+2026-07-15 13:27:35 - DEBUG - Closing /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib/qstat.F.xml.stdout
+2026-07-15 13:27:35 - DEBUG - Parsing tree of /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib/qstat.F.xml.stdout
+2026-07-15 13:27:35 - DEBUG - Closing /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib/qstat.F.xml.stdout
+2026-07-15 13:27:35 - INFO - existing_wns contains 17 entries
+2026-07-15 13:27:35 - INFO - Blind Remapping [user selected]: True,
+								  Decided Remapping: True
+2026-07-15 13:27:35 - DEBUG - Remapping decided due to: 
+	 <filter object at 0x105801b80>
+2026-07-15 13:27:35 - DEBUG - reported term_columns, DEADWEIGHT: 176	11
+2026-07-15 13:27:35 - DEBUG - reported start/stop lengths: 0--> 17
+2026-07-15 13:27:35 - WARNING - Remapping WN names and retrying heuristics
+2026-07-15 13:27:35 - DEBUG - Printed horizontally from 0 to 176
+2026-07-15 13:27:35 - DEBUG - Total nr of lines: 36
+2026-07-15 13:27:35 - DEBUG - Max line length: 316

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1078" height="393" viewBox="0 0 1078 393">
+<rect width="100%" height="100%" fill="#111111"/>
+<g font-family="Menlo, Consolas, monospace" font-size="13" fill="#f2f2f2">
+<text x="14" y="28"></text>
+<text x="14" y="45">./qtop.py     ## Queueing System report tool. Press ? for help</text>
+<text x="14" y="62">v0.9.20260610 ## For feedback and updates, see: https://github.com/qtop/qtop</text>
+<text x="14" y="79">Please try it with watch: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop.py -s &lt;SOURCEDIR&gt; -w [&lt;every_nr_</text>
+<text x="14" y="96">===&gt; Job accounting summary &lt;=== 2026-07-15 13:27:35</text>
+<text x="14" y="113">Summary: Total:3 Up:3 Free:2 Nodes | 4/16 cores |   2+1 jobs (R + Q)</text>
+<text x="14" y="130">Queues : compute: 2 | long: 0 + 1 | * implies blocked</text>
+<text x="14" y="147"></text>
+<text x="14" y="164">===&gt; Worker Nodes occupancy &lt;=== (wnid_lines/core_map/Node state/queue name)</text>
+<text x="14" y="181">node001|00__####|-|c|</text>
+<text x="14" y="198">node002|22__####|b|c|</text>
+<text x="14" y="215">node003|________|-|l|</text>
+<text x="14" y="232"></text>
+<text x="14" y="249"></text>
+<text x="14" y="266">===&gt; User accounts and pool mappings &lt;=== (sorting according to total nr. of jobs)</text>
+<text x="14" y="283">[id] unix account      |jobs &gt;=   R +    Q | nodes |       GECOS field or Grid certificate DN |</text>
+<text x="14" y="300">[ 1] carol             |   1      0      1 |     0 |                                          |</text>
+<text x="14" y="317">[ 2] bob               |   1      1      0 |     1 |                                          |</text>
+<text x="14" y="334">[ 0] alice             |   1      1      0 |     1 |                                          |</text>
+<text x="14" y="351"></text>
+<text x="14" y="368">Log file created in /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/artifacts/backend-colour/slurm-basic/home/.</text>
+</g>
+</svg>

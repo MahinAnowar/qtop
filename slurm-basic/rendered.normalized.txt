@@ -1,0 +1,20 @@
+./qtop.py     ## Queueing System report tool. Press ? for help
+v0.9.20260610 ## For feedback and updates, see: https://github.com/qtop/qtop
+Please try it with watch: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop.py -s <SOURCEDIR> -w [<every_nr_of_sec>]
+===> Job accounting summary <=== 2026-07-15 13:27:35
+Summary: Total:3 Up:3 Free:2 Nodes | 4/16 cores |   2+1 jobs (R + Q)
+Queues : compute: 2 | long: 0 + 1 | * implies blocked
+
+===> Worker Nodes occupancy <=== (wnid_lines/core_map/Node state/queue name)
+node001|00__####|-|c|
+node002|22__####|b|c|
+node003|________|-|l|
+
+
+===> User accounts and pool mappings <=== (sorting according to total nr. of jobs)
+[id] unix account      |jobs >=   R +    Q | nodes |       GECOS field or Grid certificate DN |
+[ 1] carol             |   1      0      1 |     0 |                                          |
+[ 2] bob               |   1      1      0 |     1 |                                          |
+[ 0] alice             |   1      1      0 |     1 |                                          |
+
+Log file created in /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/artifacts/backend-colour/slurm-basic/home/.local/qtop/logs/qtop.log

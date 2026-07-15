@@ -1,0 +1,1 @@
+/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python -m qtop_py.cli -s /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/basic -c ON -F -b slurm

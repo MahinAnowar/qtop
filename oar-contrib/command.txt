@@ -1,0 +1,1 @@
+/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python -m qtop_py.cli -s /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib -c ON -F -b oar

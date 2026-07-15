@@ -1,0 +1,227 @@
+{
+  "artifact_dir": "artifacts/backend-colour",
+  "cases": 10,
+  "failed": 0,
+  "max_failures": 0,
+  "passed": 10,
+  "results": [
+    {
+      "artifact": "artifacts/backend-colour/pbs-contrib",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-c",
+        "ON",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib",
+        "-raF",
+        "-b",
+        "pbs"
+      ],
+      "missing_markers": [],
+      "name": "pbs-contrib",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "pbs",
+      "screenshot": "artifacts/backend-colour/pbs-contrib/screenshot.svg",
+      "source": "qtop_py/contrib"
+    },
+    {
+      "artifact": "artifacts/backend-colour/sge-contrib",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib",
+        "-c",
+        "ON",
+        "-Fadvv",
+        "-b",
+        "sge"
+      ],
+      "missing_markers": [],
+      "name": "sge-contrib",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "sge",
+      "screenshot": "artifacts/backend-colour/sge-contrib/screenshot.svg",
+      "source": "qtop_py/contrib"
+    },
+    {
+      "artifact": "artifacts/backend-colour/slurm-basic",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/basic",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-basic",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "artifacts/backend-colour/slurm-basic/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/basic"
+    },
+    {
+      "artifact": "artifacts/backend-colour/slurm-large_cluster",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/large_cluster",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-large_cluster",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "artifacts/backend-colour/slurm-large_cluster/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/large_cluster"
+    },
+    {
+      "artifact": "artifacts/backend-colour/slurm-large_mixed",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/large_mixed",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-large_mixed",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "artifacts/backend-colour/slurm-large_mixed/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/large_mixed"
+    },
+    {
+      "artifact": "artifacts/backend-colour/slurm-large_multi_partition",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/large_multi_partition",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-large_multi_partition",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "artifacts/backend-colour/slurm-large_multi_partition/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/large_multi_partition"
+    },
+    {
+      "artifact": "artifacts/backend-colour/slurm-mixed",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/mixed",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-mixed",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "artifacts/backend-colour/slurm-mixed/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/mixed"
+    },
+    {
+      "artifact": "artifacts/backend-colour/slurm-multi_partition",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/tests/plugins/slurm_samples/multi_partition",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "slurm"
+      ],
+      "missing_markers": [],
+      "name": "slurm-multi_partition",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "slurm",
+      "screenshot": "artifacts/backend-colour/slurm-multi_partition/screenshot.svg",
+      "source": "tests/plugins/slurm_samples/multi_partition"
+    },
+    {
+      "artifact": "artifacts/backend-colour/oar-contrib",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-s",
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop_py/contrib",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "oar"
+      ],
+      "missing_markers": [],
+      "name": "oar-contrib",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "oar",
+      "screenshot": "artifacts/backend-colour/oar-contrib/screenshot.svg",
+      "source": "qtop_py/contrib"
+    },
+    {
+      "artifact": "artifacts/backend-colour/demo-generated",
+      "command": [
+        "/Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/.venv/bin/python",
+        "-m",
+        "qtop_py.cli",
+        "-c",
+        "ON",
+        "-F",
+        "-b",
+        "demo"
+      ],
+      "missing_markers": [],
+      "name": "demo-generated",
+      "ok": true,
+      "returncode": 0,
+      "scheduler": "demo",
+      "screenshot": "artifacts/backend-colour/demo-generated/screenshot.svg",
+      "source": "."
+    }
+  ]
+}

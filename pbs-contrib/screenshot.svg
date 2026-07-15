@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1078" height="682" viewBox="0 0 1078 682">
+<rect width="100%" height="100%" fill="#111111"/>
+<g font-family="Menlo, Consolas, monospace" font-size="13" fill="#f2f2f2">
+<text x="14" y="28"></text>
+<text x="14" y="45"></text>
+<text x="14" y="62">./qtop.py     ## Queueing System report tool. Press ? for help</text>
+<text x="14" y="79">v0.9.20260610 ## For feedback and updates, see: https://github.com/qtop/qtop</text>
+<text x="14" y="96">Please try it with watch: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop.py -s &lt;SOURCEDIR&gt; -w [&lt;every_nr_</text>
+<text x="14" y="113">===&gt; Job accounting summary &lt;=== 2026-07-15 13:27:34</text>
+<text x="14" y="130">Summary: Total:829 Up:819 Free:91 Nodes | 7629/7872 cores |   7590+3365 jobs (R + Q)</text>
+<text x="14" y="147">Queues : grid3000M: 4304 + 2264 | sl4m*: 0 | gridS: 2 + 2 | sl5me: 0 | sl5m: 0 + 1 | grid6000M: 0 + 3 | prod4*: 0 | sl4p*: 0 | grid2</text>
+<text x="14" y="164"></text>
+<text x="14" y="181">===&gt; Worker Nodes occupancy &lt;=== (wnid_lines/core_map/Node state/queue name)</text>
+<text x="14" y="198">lcg0621|____####|-|      |</text>
+<text x="14" y="215">lcg0622|____####|-|      |</text>
+<text x="14" y="232">lcg0623|E___####|-|g     |</text>
+<text x="14" y="249">lcg0729|________|o|      |</text>
+<text x="14" y="266">lcg0730|16611663|j|gggg  |</text>
+<text x="14" y="283">lcg0731|51156131|j|ggg   |</text>
+<text x="14" y="300">lcg0732|13333335|j|g     |</text>
+<text x="14" y="317">lcg0733|11013456|j|gggg  |</text>
+<text x="14" y="334">lcg0734|03141646|j|ggggg |</text>
+<text x="14" y="351">lcg0735|51331367|j|ggg   |</text>
+<text x="14" y="368">lcg0736|34135160|j|ggg   |</text>
+<text x="14" y="385">lcg0737|04135361|j|ggg   |</text>
+<text x="14" y="402">lcg0738|13036611|j|ggg   |</text>
+<text x="14" y="419">lcg0739|01445304|j|ggg   |</text>
+<text x="14" y="436">lcg0740|33413111|j|gg    |</text>
+<text x="14" y="453">lcg0741|33351361|j|gg    |</text>
+<text x="14" y="470">lcg0742|33365231|j|ggg   |</text>
+<text x="14" y="487">lcg0743|31434340|j|ggg   |</text>
+<text x="14" y="504">lcg0744|30631041|j|ggg   |</text>
+<text x="14" y="521">lcg0745|13154833|j|gggg  |</text>
+<text x="14" y="538">lcg0746|31311016|j|ggg   |</text>
+<text x="14" y="555">lcg0747|64155011|j|ggg   |</text>
+<text x="14" y="572">lcg0748|35031413|j|gg    |</text>
+<text x="14" y="589">lcg0749|01013001|j|g     |</text>
+<text x="14" y="606">lcg0750|71041313|j|ggg   |</text>
+<text x="14" y="623">lcg0751|33351161|j|ggg   |</text>
+<text x="14" y="640">lcg0752|63361116|j|gggg  |</text>
+<text x="14" y="657">lcg0753|30416343|j|ggg   |</text>
+</g>
+</svg>

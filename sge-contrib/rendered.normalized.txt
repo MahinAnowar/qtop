@@ -1,0 +1,34 @@
+./qtop.py     ## Queueing System report tool. Press ? for help
+v0.9.20260610 ## For feedback and updates, see: https://github.com/qtop/qtop
+Please try it with watch: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop.py -s <SOURCEDIR> -w [<every_nr_of_sec>]
+===> Job accounting summary <=== 2026-07-15 13:27:35
+Summary: Total:17 Up:17 Free:4 Nodes | 61/408 cores |   61+31 jobs (R + Q)
+Queues : alice: 59 | whole: 2 | cta: 0 | ctaprod: 0 | drihm: 0 | dteam.cg: 0 | gisela.cg: 0 | ibchem.cg: 0 | ibearth.cg: 0 | ibeng.cg: 0 | iber.cg: 0 | ibhpc.cg: 0 | ibict.cg: 0 | iblife.cg: 0 | ibops.cg: 0 | ibphys.cg: 0 | ibsocial.cg: 0 | ibtut.cg: 0 | ops.cg: 0 | sqm.test: 0 | Pending: 0 + 31 | * implies blocked
+
+===> Worker Nodes occupancy <=== (wnid_lines/core_map/Node state/queue name)
+da-p4-04|000000000001____________|r  |a |
+da-p5-01|000000000000____________|E  |a |
+da-p5-02|000000000000____________|dr |a |
+da-p5-03|000000000000____________|R  |a |
+da-p5-04|000000000000____________|hqw|a |
+da-p6-01|________________________|au |  |
+da-p6-02|________________________|-  |  |
+da-p6-03|________________________|au |  |
+da-p6-04|________________________|-  |  |
+da-p7-01|________________________|au |  |
+da-p7-02|________________________|E  |  |
+da-p7-03|________________________|-  |  |
+da-p7-04|________________________|-  |  |
+da-p8-01|________________________|E  |  |
+da-p8-02|________________________|E  |  |
+da-p8-03|2_______________________|au |wc|
+da-p8-04|________________________|E  |  |
+
+
+===> User accounts and pool mappings <=== (sorting according to total nr. of jobs)
+[id] unix account      |jobs >=   R +    Q | nodes |       GECOS field or Grid certificate DN |
+[ 0] alicesgm          |  90     60     30 |     5 |                                          |
+[ 1] sotiris           |   2      1      1 |     1 |                                          |
+[ 2] biomed017         |   1      1      0 |     1 |                                          |
+
+Log file created in /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/artifacts/backend-colour/sge-contrib/home/.local/qtop/logs/qtop.log

@@ -1,0 +1,6 @@
+2026-07-15 13:27:34 - WARNING - Failed to autodetect terminal size. (Running in an IDE?in a pipe?) Trying values in qtopconf.yaml.
+2026-07-15 13:27:34 - WARNING - Line: Job id                    Name             User            Time Use S Queue not properly parsed by regex expression. Assuming alternative qstat format.
+2026-07-15 13:27:34 - WARNING - Line: Job id                    Name             User            Time Use S Queue not properly parsed by regex expression. Assuming alternative qstat format.
+2026-07-15 13:27:34 - WARNING - Line: ------------------------- ---------------- --------------- -------- - ----- not properly parsed by regex expression. Assuming alternative qstat format.
+2026-07-15 13:27:34 - WARNING - Line: ------------------------- ---------------- --------------- -------- - ----- not properly parsed by regex expression. Assuming alternative qstat format.
+2026-07-15 13:27:34 - WARNING - Remapping WN names and retrying heuristics

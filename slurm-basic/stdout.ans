@@ -1,0 +1,21 @@
+
+[1;36m./qtop.py     ## Queueing System report tool. Press ? for help[0;m 
+v0.9.20260610 ## For feedback and updates, see: [1;36mhttps://github.com/qtop/qtop[0;m
+Please try it with watch: /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/qtop.py -s <SOURCEDIR> -w [<every_nr_of_sec>]
+[1;30m===> [0;m[1;37mJob accounting summary[0;m[1;30m <=== [0;m[1;37m2026-07-15 13:27:35[0;m
+[1;36mSummary[0;m: Total:[1;31m3[0;m Up:[1;31m3[0;m Free:[1;31m2[0;m [1;31mNodes[0;m | [1;32m4[0;m/[1;32m16[0;m [1;32mcores[0;m |   [1;34m2[0;m+[1;34m1[0;m [1;34mjobs[0;m (R + Q) 
+[1;36mQueues[0;m : compute: 2 | long: 0 + 1 | [0;31m* implies blocked[0;m
+
+[1;30m===> [0;m[1;37mWorker Nodes occupancy[0;m[1;30m <=== [0;m[1;30m(wnid_lines/core_map/Node state/queue name)[0;m
+[1;37mnode001|[0;m[0;36m00[0;m[1;30m__####[0;m[1;37m|-|c|[0;m
+[1;37mnode002|22[0;m[1;30m__####[0;m[1;37m|b|c|[0;m
+[1;37mnode003|[0;m[1;30m________[0;m[1;37m|-|l|[0;m
+
+[1;30m
+===> [0;m[1;37mUser accounts and pool mappings[0;m <=== [1;30m(sorting according to total nr. of jobs)[0;m
+[id] unix account      |jobs >=   R +    Q | nodes |       GECOS field or Grid certificate DN |
+[ [1;37m1[0;m] [1;37mcarol[0;m             [1;37m|[0;m   [1;37m1[0;m      [1;37m0[0;m      [1;37m1[0;m [1;37m|[0;m     [1;37m0[0;m [1;37m|[0;m [1;37m[0;m                                         [1;37m|[0;m
+[ [1;37m2[0;m] [1;37mbob[0;m               [1;37m|[0;m   [1;37m1[0;m      [1;37m1[0;m      [1;37m0[0;m [1;37m|[0;m     [1;37m1[0;m [1;37m|[0;m [1;37m[0;m                                         [1;37m|[0;m
+[ [0;36m0[0;m] [0;36malice[0;m             [0;36m|[0;m   [0;36m1[0;m      [0;36m1[0;m      [0;36m0[0;m [0;36m|[0;m     [0;36m1[0;m [0;36m|[0;m [0;36m[0;m                                         [0;36m|[0;m
+
+Log file created in /Users/mahinanowar/Documents/Personal/WebDev/OpenSourceProjects/qtop/artifacts/backend-colour/slurm-basic/home/.local/qtop/logs/qtop.log
